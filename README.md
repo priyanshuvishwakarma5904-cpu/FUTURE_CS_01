@@ -10,6 +10,9 @@ http://demo.testfire.net
 ## Intern Name
 Priyanshu Mohan Vishwakarma
 
+##Intern ID
+CIN:FIT/MAY26/CS8442
+
 ## Internship
 Future Interns — Cyber Security Track (CS)
 
@@ -32,20 +35,21 @@ No exploitation or active attacks performed.
 | 4 | Insecure Cookie Configuration | High |
 | 5 | Unnecessary Open Ports | High |
 | 6 | GitHub Source Code Exposed | High |
-| 7 | Server Version Exposed | Medium |
-| 8 | Server Information Leak | Medium |
-| 9 | Clickjacking Protection Missing | Medium |
-| 10 | Cookie SameSite Missing | Medium |
-| 11 | Session Management Weakness | Medium |
-| 12 | Anti-CSRF Tokens Missing | Medium |
-| 13 | Cross Domain JS Inclusion | Medium |
-| 14 | Subresource Integrity Missing | Medium |
-| 15 | Server Status Page Exposed | Medium |
-| 16 | Source Code Comments | Low |
-| 17 | Keywords Exposed in Comments | Low |
-| 18 | X-Content-Type-Options Missing | Low |
-| 19 | robots.txt Missing | Low |
-| 20 | Internal Structure Exposed | Low |
+| 7 | Exposed REST API (Swagger) | High |
+| 8 | Server Version Exposed | Medium |
+| 9 | Server Information Leak | Medium |
+| 10 | Clickjacking Protection Missing | Medium |
+| 11 | Cookie SameSite Missing | Medium |
+| 12 | Session Management Weakness | Medium |
+| 13 | Anti-CSRF Tokens Missing | Medium |
+| 14 | Cross Domain JS Inclusion | Medium |
+| 15 | Subresource Integrity Missing | Medium |
+| 16 | Server Status Page Exposed | Medium |
+| 17 | Source Code Comments | Low |
+| 18 | Keywords Exposed in Comments | Low |
+| 19 | X-Content-Type-Options Missing | Low |
+| 20 | robots.txt Missing | Low |
+| 21 | Internal Structure Exposed | Low |
 
 ## Total Findings
 - High Risk: 7
@@ -69,3 +73,4 @@ This assessment was conducted ethically and passively
 for educational purposes only as part of Future Interns
 Cyber Security Internship Program.
 No exploitation or active attacks were performed.
+
